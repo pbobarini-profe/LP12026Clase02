@@ -10,9 +10,8 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            <asp:DropDownList ID="DropDownList1" runat="server" Height="16px" Width="199px">
+            <asp:DropDownList ID="DropDownList1" runat="server" Height="16px" Width="199px" AutoPostBack="True" OnSelectedIndexChanged="DropDownList1_SelectedIndexChanged">
             </asp:DropDownList>
-            <asp:Button ID="Button1" runat="server" Text="Mostrar" />
             <br />
             <asp:Label ID="Label1" runat="server" Text=""></asp:Label>
         </div>
